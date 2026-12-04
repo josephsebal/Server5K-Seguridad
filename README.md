@@ -1,6 +1,15 @@
 # Server5K — Portafolio de Software Security
 
-**Entrega PDF actualizada:** [Reporte APE 02 · Fase 2, sesiones 1 y 2](entregas/APE-02-fase-02-control-acceso.pdf).
+## Explorar el repositorio
+
+| Sección | Contenido |
+| --- | --- |
+| [APE 03 · Fase 1](ape3/fase%201/README.md) | Plantilla Word y DFD editable de Server5K. |
+| [APE 02](guias/ape-02/README.md) | Guía y evidencias de control de acceso. |
+| [APE 02 · Avances por fase](APE02/) | Avances y evidencias de la fase 3. |
+| [APE 01](guias/ape-01/README.md) | Alcance, activos, gestión de errores y análisis OWASP. |
+| [Entregas PDF](entregas/) | Reportes de las prácticas anteriores. |
+| [Aplicación Server5K](Server5K/README.md) | Código fuente y configuración del servidor. |
 
 **APE 01: Análisis y superficie de ataque del proyecto.** Universidad Nacional de Loja · Computación · Ciclo 8A · Unidad 1.
 
@@ -10,7 +19,9 @@
 
 Aplicación auditada: [DarwinG23/Server5K](https://github.com/DarwinG23/Server5K). Este repositorio reúne el reporte, avances y evidencias de seguridad.
 
-## Último avance · APE 02
+## APE 02 · Control de acceso
+
+[Reporte APE 02 · Fase 2, sesiones 1 y 2](entregas/APE-02-fase-02-control-acceso.pdf).
 
 **Actualizado el 18/11/2026:** [Fase 2 · Sesión 2: pruebas IDOR y correcciones](guias/ape-02/fase-02-control-acceso/sesion-02-idor/README.md), con las tres pruebas IDOR, imágenes, resultados JSON, control de roles y reproducción de las siete pruebas de seguridad. Se conserva el [análisis JWT de la sesión 1](guias/ape-02/fase-02-control-acceso/sesion-01-jwt/README.md).
 
@@ -51,6 +62,6 @@ Requiere las dependencias de `Server5K/.venv`; se puede indicar otra ruta con `S
 
 ## Continuidad del curso
 
-[APE 02](guias/ape-02/README.md) contiene el análisis JWT y las pruebas IDOR de la fase 2. [APE 03](guias/ape-03/README.md) y [APE 04](guias/ape-04/README.md) mantienen espacios reservados hasta recibir sus guías. Los formatos de trabajo del portafolio se adaptan a las plantillas del EVA cuando se proporcionen.
+[APE 03](guias/ape-03/README.md) reúne los avances de modelado de amenazas. [APE 04](guias/ape-04/README.md) es el espacio de la próxima práctica.
 
 Las pruebas se limitan al entorno propio o controlado. Las capturas con claves/tokens o depuración sensible se retiraron de la copia pública del reporte; el original no se publica. El código funcional de la aplicación no se modifica desde este portafolio.

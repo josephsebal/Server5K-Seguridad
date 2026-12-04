@@ -1,5 +1,3 @@
-# Guía APE 03
+# APE 03 · Modelado de amenazas
 
-Estado: espacio reservado.
-
-El PDF proporcionado desarrolla únicamente APE 01. Incorporar la guía oficial APE 03 antes de definir carpetas por fase y entregables. No se han supuesto fechas ni actividades.
+- [Fase 1 · DFD de Server5K](../../ape3/fase%201/README.md)
