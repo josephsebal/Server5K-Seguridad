@@ -4,7 +4,7 @@
 
 | Sección | Contenido |
 | --- | --- |
-| [APE 03 · Fase 1](ape3/fase%201/README.md) | Plantilla Word y DFD editable de Server5K. |
+| [APE 03 · Fase 1](ape3/Fase01/README.md) | Plantilla Word y DFD editable de Server5K. |
 | [APE 02](guias/ape-02/README.md) | Guía y evidencias de control de acceso. |
 | [APE 02 · Avances por fase](APE02/) | Avances y evidencias de la fase 3. |
 | [APE 01](guias/ape-01/README.md) | Alcance, activos, gestión de errores y análisis OWASP. |
