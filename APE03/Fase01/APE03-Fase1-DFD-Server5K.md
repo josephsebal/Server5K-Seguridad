@@ -38,4 +38,4 @@ El DFD muestra dónde circulan los datos y qué partes del código conviene revi
 
 STRIDE identifica el tipo de amenaza. Por ejemplo, hacerse pasar por un juez es suplantación. DREAD ayuda a decidir qué atender primero según el daño, la facilidad de repetir y aprovechar la amenaza, los usuarios afectados y la facilidad de descubrirla. Con tiempo limitado, se atiende primero el riesgo con mayor puntuación. Por ejemplo, si falsificar tiempos puede alterar toda la clasificación, ese riesgo puede tener prioridad sobre un retraso breve al mostrar los resultados.
 
-[Descargar Word](APE03-Fase1-DFD-Server5K.docx) · [Abrir DFD editable](Server5K-DFD.drawio)
+[Versión PDF](APE03-Fase1-DFD-Server5K.pdf) · [Ver en Google Docs](https://docs.google.com/document/d/1rRg2gjV5LqV1qpUDMpugMEpZ7E3iYenx/edit) · [Descargar Word](APE03-Fase1-DFD-Server5K.docx) · [Abrir DFD editable](Server5K-DFD.drawio)
