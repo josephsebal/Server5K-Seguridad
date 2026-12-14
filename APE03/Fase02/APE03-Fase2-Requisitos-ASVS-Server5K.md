@@ -1,6 +1,6 @@
 # APE 03 · Fase 2 · Requisitos de seguridad con OWASP ASVS 5.0
 
-**Integrantes:** Darwin Enrique Granda Orosco, Darwin Andrés Sarango Soto, Joseph Sebastián Balcazar Loaiza y Elias Sebastián Poma Granda
+**Integrantes:** Darwin Enrique Granda Orosco, Darwin Andrés Sarango Soto y Joseph Sebastián Balcazar Loaiza
 
 **Aplicación:** Server5K · **Fechas:** sesión 1, viernes 11 de diciembre de 2026; sesión 2, lunes 14 de diciembre de 2026
 
