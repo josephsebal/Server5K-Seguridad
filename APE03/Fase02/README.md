@@ -2,6 +2,7 @@
 
 Sesión 1: viernes 11 de diciembre de 2026 · Sesión 2: lunes 14 de diciembre de 2026.
 
+- [Informe Markdown](APE03-Fase2-Requisitos-ASVS-Server5K.md) para leer en GitHub.
 - [Documento Word](APE03-Fase2-Requisitos-ASVS-Server5K.docx) con la plantilla de la universidad resuelta.
 
 El documento contiene:
